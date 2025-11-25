@@ -16,6 +16,32 @@ namespace GOSO_Hotel.Repository
             connectionString = ConfigurationManager.ConnectionStrings["GOSOHotel"].ConnectionString;
         }
 
+        public bool UpdateRoomStatusByRoomNo(int roomNo, string status)
+        {
+            try
+            {
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query = "UPDATE Room SET Status = @status, ModifiedDate = @modifiedDate WHERE RoomNo = @roomNo";
+
+                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@status", status ?? string.Empty);
+                        cmd.Parameters.AddWithValue("@modifiedDate", DateTime.Now);
+                        cmd.Parameters.AddWithValue("@roomNo", roomNo);
+
+                        return cmd.ExecuteNonQuery() > 0;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error updating room status: {ex.Message}");
+                throw;
+            }
+        }
+
         public RoomModel CreateRoom(RoomModel room)
         {
             try

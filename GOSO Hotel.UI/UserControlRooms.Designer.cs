@@ -96,12 +96,12 @@
             this.roomsTabcntrl.Controls.Add(this.roomaddtab);
             this.roomsTabcntrl.Controls.Add(this.deleteRoomTab);
             this.roomsTabcntrl.Controls.Add(this.tabPage1);
-            this.roomsTabcntrl.Location = new System.Drawing.Point(28, 34);
-            this.roomsTabcntrl.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.roomsTabcntrl.Location = new System.Drawing.Point(21, 28);
+            this.roomsTabcntrl.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.roomsTabcntrl.Multiline = true;
             this.roomsTabcntrl.Name = "roomsTabcntrl";
             this.roomsTabcntrl.SelectedIndex = 0;
-            this.roomsTabcntrl.Size = new System.Drawing.Size(1123, 544);
+            this.roomsTabcntrl.Size = new System.Drawing.Size(842, 442);
             this.roomsTabcntrl.TabIndex = 0;
             // 
             // roomsearch
@@ -113,10 +113,10 @@
             this.roomsearch.Controls.Add(this.label1);
             this.roomsearch.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.roomsearch.Location = new System.Drawing.Point(4, 4);
-            this.roomsearch.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.roomsearch.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.roomsearch.Name = "roomsearch";
-            this.roomsearch.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.roomsearch.Size = new System.Drawing.Size(1115, 515);
+            this.roomsearch.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.roomsearch.Size = new System.Drawing.Size(834, 416);
             this.roomsearch.TabIndex = 0;
             this.roomsearch.Text = "Rooms Search";
             this.roomsearch.UseVisualStyleBackColor = true;
@@ -126,23 +126,22 @@
             this.roomSearchDGrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.roomSearchDGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.roomSearchDGrid.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.roomSearchDGrid.Enabled = false;
-            this.roomSearchDGrid.Location = new System.Drawing.Point(3, 163);
-            this.roomSearchDGrid.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.roomSearchDGrid.Location = new System.Drawing.Point(2, 130);
+            this.roomSearchDGrid.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.roomSearchDGrid.Name = "roomSearchDGrid";
             this.roomSearchDGrid.ReadOnly = true;
             this.roomSearchDGrid.RowHeadersWidth = 51;
             this.roomSearchDGrid.RowTemplate.Height = 24;
-            this.roomSearchDGrid.Size = new System.Drawing.Size(1109, 350);
+            this.roomSearchDGrid.Size = new System.Drawing.Size(830, 284);
             this.roomSearchDGrid.TabIndex = 7;
             // 
             // btnSearch
             // 
             this.btnSearch.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.btnSearch.Location = new System.Drawing.Point(567, 111);
-            this.btnSearch.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSearch.Location = new System.Drawing.Point(425, 90);
+            this.btnSearch.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(143, 33);
+            this.btnSearch.Size = new System.Drawing.Size(107, 27);
             this.btnSearch.TabIndex = 6;
             this.btnSearch.Text = "Search";
             this.btnSearch.UseVisualStyleBackColor = false;
@@ -151,19 +150,20 @@
             // RoomNotxt
             // 
             this.RoomNotxt.Font = new System.Drawing.Font("Century Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.RoomNotxt.Location = new System.Drawing.Point(323, 111);
-            this.RoomNotxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomNotxt.Location = new System.Drawing.Point(242, 90);
+            this.RoomNotxt.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomNotxt.Name = "RoomNotxt";
-            this.RoomNotxt.Size = new System.Drawing.Size(221, 32);
+            this.RoomNotxt.Size = new System.Drawing.Size(167, 27);
             this.RoomNotxt.TabIndex = 5;
             this.RoomNotxt.TextChanged += new System.EventHandler(this.RoomNotxt_TextChanged_1);
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(349, 78);
+            this.label2.Location = new System.Drawing.Point(262, 63);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(101, 16);
+            this.label2.Size = new System.Drawing.Size(84, 15);
             this.label2.TabIndex = 1;
             this.label2.Text = "Room number:";
             // 
@@ -171,9 +171,10 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Century Gothic", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(3, 2);
+            this.label1.Location = new System.Drawing.Point(2, 2);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(128, 22);
+            this.label1.Size = new System.Drawing.Size(107, 18);
             this.label1.TabIndex = 0;
             this.label1.Text = "RoomSearch:";
             // 
@@ -194,10 +195,10 @@
             this.roomaddtab.Controls.Add(this.label5);
             this.roomaddtab.Controls.Add(this.label3);
             this.roomaddtab.Location = new System.Drawing.Point(4, 4);
-            this.roomaddtab.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.roomaddtab.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.roomaddtab.Name = "roomaddtab";
-            this.roomaddtab.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.roomaddtab.Size = new System.Drawing.Size(1115, 515);
+            this.roomaddtab.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.roomaddtab.Size = new System.Drawing.Size(834, 416);
             this.roomaddtab.TabIndex = 1;
             this.roomaddtab.Text = "Add Room";
             this.roomaddtab.UseVisualStyleBackColor = true;
@@ -205,10 +206,10 @@
             // btnAddRoom
             // 
             this.btnAddRoom.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.btnAddRoom.Location = new System.Drawing.Point(473, 348);
-            this.btnAddRoom.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAddRoom.Location = new System.Drawing.Point(355, 283);
+            this.btnAddRoom.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnAddRoom.Name = "btnAddRoom";
-            this.btnAddRoom.Size = new System.Drawing.Size(160, 44);
+            this.btnAddRoom.Size = new System.Drawing.Size(120, 36);
             this.btnAddRoom.TabIndex = 20;
             this.btnAddRoom.Text = "Add Room";
             this.btnAddRoom.UseVisualStyleBackColor = false;
@@ -216,67 +217,66 @@
             // 
             // txtCapacity
             // 
-            this.txtCapacity.Location = new System.Drawing.Point(751, 244);
-            this.txtCapacity.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtCapacity.Location = new System.Drawing.Point(563, 198);
+            this.txtCapacity.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtCapacity.Multiline = true;
             this.txtCapacity.Name = "txtCapacity";
-            this.txtCapacity.Size = new System.Drawing.Size(159, 31);
+            this.txtCapacity.Size = new System.Drawing.Size(120, 26);
             this.txtCapacity.TabIndex = 19;
             // 
             // txtBedNo
             // 
-            this.txtBedNo.Location = new System.Drawing.Point(751, 158);
-            this.txtBedNo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtBedNo.Location = new System.Drawing.Point(563, 128);
+            this.txtBedNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtBedNo.Multiline = true;
             this.txtBedNo.Name = "txtBedNo";
-            this.txtBedNo.Size = new System.Drawing.Size(159, 31);
+            this.txtBedNo.Size = new System.Drawing.Size(120, 26);
             this.txtBedNo.TabIndex = 18;
             // 
             // txtRoomNo
             // 
-            this.txtRoomNo.Location = new System.Drawing.Point(208, 158);
-            this.txtRoomNo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtRoomNo.Location = new System.Drawing.Point(156, 128);
+            this.txtRoomNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtRoomNo.Multiline = true;
             this.txtRoomNo.Name = "txtRoomNo";
-            this.txtRoomNo.Size = new System.Drawing.Size(160, 31);
+            this.txtRoomNo.Size = new System.Drawing.Size(121, 26);
             this.txtRoomNo.TabIndex = 17;
             // 
             // txtRoomType
             // 
             this.txtRoomType.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtRoomType.FormattingEnabled = true;
-            this.txtRoomType.Location = new System.Drawing.Point(208, 245);
-            this.txtRoomType.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRoomType.Location = new System.Drawing.Point(156, 199);
             this.txtRoomType.Name = "txtRoomType";
-            this.txtRoomType.Size = new System.Drawing.Size(160, 32);
+            this.txtRoomType.Size = new System.Drawing.Size(121, 26);
             this.txtRoomType.TabIndex = 16;
             // 
             // txtPrice
             // 
-            this.txtPrice.Location = new System.Drawing.Point(472, 158);
-            this.txtPrice.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtPrice.Location = new System.Drawing.Point(354, 128);
+            this.txtPrice.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtPrice.Multiline = true;
             this.txtPrice.Name = "txtPrice";
-            this.txtPrice.Size = new System.Drawing.Size(160, 31);
+            this.txtPrice.Size = new System.Drawing.Size(121, 26);
             this.txtPrice.TabIndex = 15;
             // 
             // cbStatus
             // 
             this.cbStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbStatus.FormattingEnabled = true;
-            this.cbStatus.Location = new System.Drawing.Point(472, 245);
-            this.cbStatus.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cbStatus.Location = new System.Drawing.Point(354, 199);
             this.cbStatus.Name = "cbStatus";
-            this.cbStatus.Size = new System.Drawing.Size(160, 32);
+            this.cbStatus.Size = new System.Drawing.Size(121, 26);
             this.cbStatus.TabIndex = 14;
             // 
             // label16
             // 
             this.label16.AutoSize = true;
             this.label16.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.Location = new System.Drawing.Point(468, 223);
+            this.label16.Location = new System.Drawing.Point(351, 181);
+            this.label16.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(89, 16);
+            this.label16.Size = new System.Drawing.Size(74, 15);
             this.label16.TabIndex = 13;
             this.label16.Text = "Room Status:";
             // 
@@ -284,9 +284,10 @@
             // 
             this.label15.AutoSize = true;
             this.label15.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.Location = new System.Drawing.Point(468, 137);
+            this.label15.Location = new System.Drawing.Point(351, 111);
+            this.label15.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(83, 16);
+            this.label15.Size = new System.Drawing.Size(71, 15);
             this.label15.TabIndex = 11;
             this.label15.Text = "Room Price:";
             // 
@@ -294,9 +295,10 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(747, 223);
+            this.label8.Location = new System.Drawing.Point(560, 181);
+            this.label8.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(72, 16);
+            this.label8.Size = new System.Drawing.Size(58, 15);
             this.label8.TabIndex = 5;
             this.label8.Text = "Capacity:";
             // 
@@ -304,9 +306,10 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(204, 223);
+            this.label7.Location = new System.Drawing.Point(153, 181);
+            this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(82, 16);
+            this.label7.Size = new System.Drawing.Size(68, 15);
             this.label7.TabIndex = 4;
             this.label7.Text = "Room Type:";
             // 
@@ -314,9 +317,10 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(747, 137);
+            this.label6.Location = new System.Drawing.Point(560, 111);
+            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(114, 16);
+            this.label6.Size = new System.Drawing.Size(95, 15);
             this.label6.TabIndex = 3;
             this.label6.Text = "Number of Beds:";
             // 
@@ -324,9 +328,10 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Century Gothic", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(204, 137);
+            this.label5.Location = new System.Drawing.Point(153, 111);
+            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(64, 16);
+            this.label5.Size = new System.Drawing.Size(52, 15);
             this.label5.TabIndex = 2;
             this.label5.Text = "Room Id:";
             // 
@@ -334,9 +339,10 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Century Gothic", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(3, 2);
+            this.label3.Location = new System.Drawing.Point(2, 2);
+            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(108, 22);
+            this.label3.Size = new System.Drawing.Size(90, 18);
             this.label3.TabIndex = 1;
             this.label3.Text = "Add Room:";
             // 
@@ -349,30 +355,30 @@
             this.deleteRoomTab.Controls.Add(this.label9);
             this.deleteRoomTab.Controls.Add(this.label4);
             this.deleteRoomTab.Location = new System.Drawing.Point(4, 4);
-            this.deleteRoomTab.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.deleteRoomTab.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.deleteRoomTab.Name = "deleteRoomTab";
-            this.deleteRoomTab.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.deleteRoomTab.Size = new System.Drawing.Size(1115, 515);
+            this.deleteRoomTab.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.deleteRoomTab.Size = new System.Drawing.Size(834, 416);
             this.deleteRoomTab.TabIndex = 2;
             this.deleteRoomTab.Text = "Delete Room";
             this.deleteRoomTab.UseVisualStyleBackColor = true;
             // 
             // txtDeleteByRoomNo
             // 
-            this.txtDeleteByRoomNo.Location = new System.Drawing.Point(269, 75);
-            this.txtDeleteByRoomNo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtDeleteByRoomNo.Location = new System.Drawing.Point(202, 61);
+            this.txtDeleteByRoomNo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtDeleteByRoomNo.Multiline = true;
             this.txtDeleteByRoomNo.Name = "txtDeleteByRoomNo";
-            this.txtDeleteByRoomNo.Size = new System.Drawing.Size(248, 40);
+            this.txtDeleteByRoomNo.Size = new System.Drawing.Size(187, 33);
             this.txtDeleteByRoomNo.TabIndex = 14;
             // 
             // deleteRoomSearchbtn
             // 
             this.deleteRoomSearchbtn.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.deleteRoomSearchbtn.Location = new System.Drawing.Point(524, 75);
-            this.deleteRoomSearchbtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.deleteRoomSearchbtn.Location = new System.Drawing.Point(393, 61);
+            this.deleteRoomSearchbtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.deleteRoomSearchbtn.Name = "deleteRoomSearchbtn";
-            this.deleteRoomSearchbtn.Size = new System.Drawing.Size(112, 41);
+            this.deleteRoomSearchbtn.Size = new System.Drawing.Size(84, 33);
             this.deleteRoomSearchbtn.TabIndex = 13;
             this.deleteRoomSearchbtn.Text = "Search";
             this.deleteRoomSearchbtn.UseVisualStyleBackColor = false;
@@ -381,10 +387,10 @@
             // deleteRoombtn
             // 
             this.deleteRoombtn.BackColor = System.Drawing.Color.Red;
-            this.deleteRoombtn.Location = new System.Drawing.Point(641, 75);
-            this.deleteRoombtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.deleteRoombtn.Location = new System.Drawing.Point(481, 61);
+            this.deleteRoombtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.deleteRoombtn.Name = "deleteRoombtn";
-            this.deleteRoombtn.Size = new System.Drawing.Size(112, 41);
+            this.deleteRoombtn.Size = new System.Drawing.Size(84, 33);
             this.deleteRoombtn.TabIndex = 12;
             this.deleteRoombtn.Text = "Delete";
             this.deleteRoombtn.UseVisualStyleBackColor = false;
@@ -394,14 +400,13 @@
             // 
             this.roomDeleteDGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.roomDeleteDGrid.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.roomDeleteDGrid.Enabled = false;
-            this.roomDeleteDGrid.Location = new System.Drawing.Point(3, 160);
-            this.roomDeleteDGrid.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.roomDeleteDGrid.Location = new System.Drawing.Point(2, 127);
+            this.roomDeleteDGrid.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.roomDeleteDGrid.Name = "roomDeleteDGrid";
             this.roomDeleteDGrid.ReadOnly = true;
             this.roomDeleteDGrid.RowHeadersWidth = 51;
             this.roomDeleteDGrid.RowTemplate.Height = 24;
-            this.roomDeleteDGrid.Size = new System.Drawing.Size(1109, 353);
+            this.roomDeleteDGrid.Size = new System.Drawing.Size(830, 287);
             this.roomDeleteDGrid.TabIndex = 11;
             this.roomDeleteDGrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.roomDeleteDGrid_CellContentClick_1);
             // 
@@ -409,9 +414,10 @@
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Century Gothic", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(265, 37);
+            this.label9.Location = new System.Drawing.Point(199, 30);
+            this.label9.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(142, 22);
+            this.label9.Size = new System.Drawing.Size(118, 18);
             this.label9.TabIndex = 3;
             this.label9.Text = "Room Number:";
             // 
@@ -419,9 +425,10 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Century Gothic", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(3, 2);
+            this.label4.Location = new System.Drawing.Point(2, 2);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(129, 22);
+            this.label4.Size = new System.Drawing.Size(108, 18);
             this.label4.TabIndex = 1;
             this.label4.Text = "Delete Room:";
             // 
@@ -445,10 +452,10 @@
             this.tabPage1.Controls.Add(this.label11);
             this.tabPage1.Controls.Add(this.label10);
             this.tabPage1.Location = new System.Drawing.Point(4, 4);
-            this.tabPage1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tabPage1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.tabPage1.Name = "tabPage1";
-            this.tabPage1.Padding = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.tabPage1.Size = new System.Drawing.Size(1115, 515);
+            this.tabPage1.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.tabPage1.Size = new System.Drawing.Size(834, 416);
             this.tabPage1.TabIndex = 3;
             this.tabPage1.Text = "Update Room";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -457,10 +464,10 @@
             // 
             this.RoomModUpdatebtn.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.RoomModUpdatebtn.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.RoomModUpdatebtn.Location = new System.Drawing.Point(925, 164);
-            this.RoomModUpdatebtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomModUpdatebtn.Location = new System.Drawing.Point(694, 133);
+            this.RoomModUpdatebtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomModUpdatebtn.Name = "RoomModUpdatebtn";
-            this.RoomModUpdatebtn.Size = new System.Drawing.Size(144, 43);
+            this.RoomModUpdatebtn.Size = new System.Drawing.Size(108, 35);
             this.RoomModUpdatebtn.TabIndex = 30;
             this.RoomModUpdatebtn.Text = "Update";
             this.RoomModUpdatebtn.UseVisualStyleBackColor = false;
@@ -470,10 +477,10 @@
             // 
             this.RoomModSearchbtn.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.RoomModSearchbtn.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.RoomModSearchbtn.Location = new System.Drawing.Point(603, 164);
-            this.RoomModSearchbtn.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomModSearchbtn.Location = new System.Drawing.Point(452, 133);
+            this.RoomModSearchbtn.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomModSearchbtn.Name = "RoomModSearchbtn";
-            this.RoomModSearchbtn.Size = new System.Drawing.Size(160, 43);
+            this.RoomModSearchbtn.Size = new System.Drawing.Size(120, 35);
             this.RoomModSearchbtn.TabIndex = 29;
             this.RoomModSearchbtn.Text = "Search";
             this.RoomModSearchbtn.UseVisualStyleBackColor = false;
@@ -482,24 +489,23 @@
             // RoomModSearchtxt
             // 
             this.RoomModSearchtxt.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.RoomModSearchtxt.Location = new System.Drawing.Point(324, 170);
-            this.RoomModSearchtxt.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomModSearchtxt.Location = new System.Drawing.Point(243, 138);
+            this.RoomModSearchtxt.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomModSearchtxt.Name = "RoomModSearchtxt";
-            this.RoomModSearchtxt.Size = new System.Drawing.Size(272, 30);
+            this.RoomModSearchtxt.Size = new System.Drawing.Size(205, 26);
             this.RoomModSearchtxt.TabIndex = 28;
             // 
             // RoomModificationDGrid
             // 
             this.RoomModificationDGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.RoomModificationDGrid.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.RoomModificationDGrid.Enabled = false;
-            this.RoomModificationDGrid.Location = new System.Drawing.Point(3, 221);
-            this.RoomModificationDGrid.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomModificationDGrid.Location = new System.Drawing.Point(2, 177);
+            this.RoomModificationDGrid.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomModificationDGrid.Name = "RoomModificationDGrid";
             this.RoomModificationDGrid.ReadOnly = true;
             this.RoomModificationDGrid.RowHeadersWidth = 51;
             this.RoomModificationDGrid.RowTemplate.Height = 24;
-            this.RoomModificationDGrid.Size = new System.Drawing.Size(1109, 292);
+            this.RoomModificationDGrid.Size = new System.Drawing.Size(830, 237);
             this.RoomModificationDGrid.TabIndex = 27;
             this.RoomModificationDGrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.RoomModificationDGrid_CellContentClick_1);
             // 
@@ -507,9 +513,10 @@
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label18.Location = new System.Drawing.Point(921, 69);
+            this.label18.Location = new System.Drawing.Point(691, 56);
+            this.label18.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(103, 19);
+            this.label18.Size = new System.Drawing.Size(86, 17);
             this.label18.TabIndex = 26;
             this.label18.Text = "Room Price";
             // 
@@ -517,9 +524,10 @@
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.Location = new System.Drawing.Point(740, 68);
+            this.label13.Location = new System.Drawing.Point(555, 55);
+            this.label13.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(106, 19);
+            this.label13.Size = new System.Drawing.Size(87, 17);
             this.label13.TabIndex = 25;
             this.label13.Text = "Room Type:";
             // 
@@ -527,9 +535,10 @@
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(569, 68);
+            this.label14.Location = new System.Drawing.Point(427, 55);
+            this.label14.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(146, 19);
+            this.label14.Size = new System.Drawing.Size(119, 17);
             this.label14.TabIndex = 24;
             this.label14.Text = "Number of Beds:";
             // 
@@ -537,83 +546,86 @@
             // 
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label17.Location = new System.Drawing.Point(396, 69);
+            this.label17.Location = new System.Drawing.Point(297, 56);
+            this.label17.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(108, 19);
+            this.label17.Size = new System.Drawing.Size(90, 17);
             this.label17.TabIndex = 23;
             this.label17.Text = "Room Status";
             // 
             // txtRoomPriceUpdate
             // 
-            this.txtRoomPriceUpdate.Location = new System.Drawing.Point(925, 92);
-            this.txtRoomPriceUpdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtRoomPriceUpdate.Location = new System.Drawing.Point(694, 75);
+            this.txtRoomPriceUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtRoomPriceUpdate.Multiline = true;
             this.txtRoomPriceUpdate.Name = "txtRoomPriceUpdate";
-            this.txtRoomPriceUpdate.Size = new System.Drawing.Size(143, 24);
+            this.txtRoomPriceUpdate.Size = new System.Drawing.Size(108, 20);
             this.txtRoomPriceUpdate.TabIndex = 22;
             // 
             // txtRoomTypeUpdate
             // 
             this.txtRoomTypeUpdate.FormattingEnabled = true;
-            this.txtRoomTypeUpdate.Location = new System.Drawing.Point(744, 91);
-            this.txtRoomTypeUpdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtRoomTypeUpdate.Location = new System.Drawing.Point(558, 74);
+            this.txtRoomTypeUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtRoomTypeUpdate.Name = "txtRoomTypeUpdate";
-            this.txtRoomTypeUpdate.Size = new System.Drawing.Size(143, 24);
+            this.txtRoomTypeUpdate.Size = new System.Drawing.Size(108, 21);
             this.txtRoomTypeUpdate.TabIndex = 21;
             // 
             // txtBedCountUpdate
             // 
-            this.txtBedCountUpdate.Location = new System.Drawing.Point(573, 92);
-            this.txtBedCountUpdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtBedCountUpdate.Location = new System.Drawing.Point(430, 75);
+            this.txtBedCountUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtBedCountUpdate.Multiline = true;
             this.txtBedCountUpdate.Name = "txtBedCountUpdate";
-            this.txtBedCountUpdate.Size = new System.Drawing.Size(143, 24);
+            this.txtBedCountUpdate.Size = new System.Drawing.Size(108, 20);
             this.txtBedCountUpdate.TabIndex = 20;
             // 
             // RoomStatusUpdate
             // 
             this.RoomStatusUpdate.FormattingEnabled = true;
-            this.RoomStatusUpdate.Location = new System.Drawing.Point(400, 91);
-            this.RoomStatusUpdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomStatusUpdate.Location = new System.Drawing.Point(300, 74);
+            this.RoomStatusUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomStatusUpdate.Name = "RoomStatusUpdate";
-            this.RoomStatusUpdate.Size = new System.Drawing.Size(143, 24);
+            this.RoomStatusUpdate.Size = new System.Drawing.Size(108, 21);
             this.RoomStatusUpdate.TabIndex = 19;
             // 
             // txtCapacityUpdate
             // 
-            this.txtCapacityUpdate.Location = new System.Drawing.Point(221, 91);
-            this.txtCapacityUpdate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtCapacityUpdate.Location = new System.Drawing.Point(166, 74);
+            this.txtCapacityUpdate.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtCapacityUpdate.Multiline = true;
             this.txtCapacityUpdate.Name = "txtCapacityUpdate";
-            this.txtCapacityUpdate.Size = new System.Drawing.Size(143, 25);
+            this.txtCapacityUpdate.Size = new System.Drawing.Size(108, 21);
             this.txtCapacityUpdate.TabIndex = 18;
             // 
             // label12
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.Location = new System.Drawing.Point(217, 68);
+            this.label12.Location = new System.Drawing.Point(163, 55);
+            this.label12.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(89, 19);
+            this.label12.Size = new System.Drawing.Size(74, 17);
             this.label12.TabIndex = 17;
             this.label12.Text = "Capacity:";
             // 
             // RoomNoUpdatecmb
             // 
-            this.RoomNoUpdatecmb.Location = new System.Drawing.Point(48, 92);
-            this.RoomNoUpdatecmb.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.RoomNoUpdatecmb.Location = new System.Drawing.Point(36, 75);
+            this.RoomNoUpdatecmb.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.RoomNoUpdatecmb.Multiline = true;
             this.RoomNoUpdatecmb.Name = "RoomNoUpdatecmb";
-            this.RoomNoUpdatecmb.Size = new System.Drawing.Size(143, 24);
+            this.RoomNoUpdatecmb.Size = new System.Drawing.Size(108, 20);
             this.RoomNoUpdatecmb.TabIndex = 16;
             // 
             // label11
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(44, 69);
+            this.label11.Location = new System.Drawing.Point(33, 56);
+            this.label11.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(86, 19);
+            this.label11.Size = new System.Drawing.Size(71, 17);
             this.label11.TabIndex = 3;
             this.label11.Text = "RoomNo:";
             // 
@@ -621,9 +633,10 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Century Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(3, 2);
+            this.label10.Location = new System.Drawing.Point(2, 2);
+            this.label10.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(168, 19);
+            this.label10.Size = new System.Drawing.Size(142, 17);
             this.label10.TabIndex = 1;
             this.label10.Text = "Room Modification:";
             // 
@@ -645,13 +658,13 @@
             // 
             // UserControlRooms
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.roomsTabcntrl);
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "UserControlRooms";
-            this.Size = new System.Drawing.Size(1196, 603);
+            this.Size = new System.Drawing.Size(897, 490);
             this.roomsTabcntrl.ResumeLayout(false);
             this.roomsearch.ResumeLayout(false);
             this.roomsearch.PerformLayout();

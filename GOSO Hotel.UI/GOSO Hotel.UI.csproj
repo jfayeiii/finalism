@@ -228,6 +228,10 @@
       <Project>{5BCC27F9-8221-4290-92BD-DD9AAE07BB61}</Project>
       <Name>GOSO Hotel.Model</Name>
     </ProjectReference>
+    <ProjectReference Include="..\GOSO Hotel.Repository\GOSO Hotel.Repository.csproj">
+      <Project>{2CCD5504-BD88-460E-A5F6-4D6450BDBE7D}</Project>
+      <Name>GOSO Hotel.Repository</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

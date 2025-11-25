@@ -1,6 +1,7 @@
 ﻿using GOSO_Hotel.Model;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
@@ -15,7 +16,7 @@ namespace GOSO_Hotel.Repository
 
         public UserRepository()
         {
-            this.connectionString = "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=GOSOHotel.DB;Integrated Security=True;TrustServerCertificate=True";
+            connectionString = ConfigurationManager.ConnectionStrings["GOSOHotel"].ConnectionString;
         }
 
         public UserModel ValidateUser(string Username, string Password, bool isAdmin)

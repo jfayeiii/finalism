@@ -21,6 +21,13 @@ namespace GOSO_Hotel.UI
 
             this.StartPosition = FormStartPosition.CenterScreen;
             this.Size = new Size(width, height);
+            // subscribe to room status changes so front desk UI can refresh
+            try
+            {
+                GOSO_Hotel.Controller.AppEvents.OnRoomStatusChanged -= OnRoomRoomStatusChanged;
+                GOSO_Hotel.Controller.AppEvents.OnRoomStatusChanged += OnRoomRoomStatusChanged;
+            }
+            catch { }
         }
         private void MovePanel(Control btn)
         {
@@ -53,68 +60,83 @@ namespace GOSO_Hotel.UI
 
         }
 
-        private void guestInfobtn_Click(object sender, EventArgs e)
+        private void reservationstatsbtn_Click(object sender, EventArgs e)
         {
-            MovePanel(guestInfobtn);
+            MovePanel(reservationstatsbtn);
             FrontDeskPanelMain.Controls.Clear();
 
-            UserControlGuestInformationcs guestInfo = new UserControlGuestInformationcs();
-            guestInfo.Dock = DockStyle.Fill;
-
-
-            FrontDeskPanelMain.Controls.Add(guestInfo);
+            var rec = new GOSO_Hotel.UI.UseControlAdmin.ReservationandGuestRecords();
+            rec.Dock = DockStyle.Fill;
+            FrontDeskPanelMain.Controls.Add(rec);
         }
 
-        private void fdreservationbtn_Click(object sender, EventArgs e)
+        private void BillingPaymentbtn_Click(object sender, EventArgs e)
         {
-            MovePanel(fdreservationbtn);
+            MovePanel(BillingPaymentbtn);
             FrontDeskPanelMain.Controls.Clear();
 
-            UserControlReservation usreserve = new UserControlReservation();
-            usreserve.Dock = DockStyle.Fill;
-
-
-            FrontDeskPanelMain.Controls.Add(usreserve);
-
-        }
-
-        private void fdBillingPaymentbtn_Click(object sender, EventArgs e)
-        {
-            MovePanel(fdBillingPaymentbtn);
-            FrontDeskPanelMain.Controls.Clear();
-
-            UserControlBillingPayment billingPayment = new UserControlBillingPayment();
+            var billingPayment = new UserControlBillingPayment();
             billingPayment.Dock = DockStyle.Fill;
-
             FrontDeskPanelMain.Controls.Add(billingPayment);
-
         }
 
-        private void fdReservationStatbtn_Click(object sender, EventArgs e)
+        // Designer expects method named checkincheckoutbtn_Click
+        private void checkincheckoutbtn_Click(object sender, EventArgs e)
         {
-            MovePanel(fdReservationStatbtn);
-            FrontDeskPanelMain.Controls.Clear();
-
-            UserControlReservationStatus stat = new UserControlReservationStatus();
-            stat.Dock = DockStyle.Fill;
-
-            FrontDeskPanelMain.Controls.Add(stat);
-
-        }
-
-
-        private void CheckInCheckOutbtn_Click_1(object sender, EventArgs e)
-        {
-            MovePanel(CheckInCheckOutbtn);
+            MovePanel(checkincheckoutbtn);
             FrontDeskPanelMain.Controls.Clear();
 
             UserControlCheckInCheckOut checkInCheckOut = new UserControlCheckInCheckOut();
             checkInCheckOut.Dock = DockStyle.Fill;
 
             FrontDeskPanelMain.Controls.Add(checkInCheckOut);
-
         }
 
-      
+        public void LoadUserControl(UserControl control)
+        {
+            FrontDeskPanelMain.Controls.Clear();
+            control.Dock = DockStyle.Fill;
+            FrontDeskPanelMain.Controls.Add(control);
+            // if the control supports a refresh method, call it
+            try
+            {
+                var adminRec = control as GOSO_Hotel.UI.UseControlAdmin.ReservationandGuestRecords;
+                if (adminRec != null) adminRec.RefreshRoomLists();
+
+                var reservation = control as UserControlReservation;
+                if (reservation != null)
+                {
+                    try { reservation.GetType().GetMethod("LoadRoomTypes")?.Invoke(reservation, null); } catch { }
+                    try { reservation.GetType().GetMethod("UpdateAvailableRoomNumber")?.Invoke(reservation, null); } catch { }
+                }
+            }
+            catch { }
+        }
+
+        private void OnRoomRoomStatusChanged()
+        {
+            try
+            {
+                // if currently showing a reservation control, refresh it
+                if (FrontDeskPanelMain.Controls.Count > 0)
+                {
+                    var control = FrontDeskPanelMain.Controls[0];
+                    try
+                    {
+                        var adminRec = control as GOSO_Hotel.UI.UseControlAdmin.ReservationandGuestRecords;
+                        if (adminRec != null) adminRec.RefreshRoomLists();
+
+                        var reservation = control as UserControlReservation;
+                        if (reservation != null)
+                        {
+                            try { reservation.GetType().GetMethod("LoadRoomTypes")?.Invoke(reservation, null); } catch { }
+                            try { reservation.GetType().GetMethod("UpdateAvailableRoomNumber")?.Invoke(reservation, null); } catch { }
+                        }
+                    }
+                    catch { }
+                }
+            }
+            catch { }
+        }
     }
 }

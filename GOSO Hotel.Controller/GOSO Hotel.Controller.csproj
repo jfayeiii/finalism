@@ -44,7 +44,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AppEvents.cs" />
     <Compile Include="CheckInCheckOutController.cs" />
+    <Compile Include="CustomerReservationController.cs" />
     <Compile Include="RoomController.cs" />
     <Compile Include="UserController.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

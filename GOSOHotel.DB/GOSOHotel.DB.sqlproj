@@ -79,6 +79,9 @@
     <Build Include="Table\Room.sql" />
     <Build Include="Table\GuestRecord.sql" />
     <Build Include="Table\Reservation.sql" />
-    <Build Include="Table\Billing.sql" />
+    <Build Include="Table\dbo.CustomerReservation.sql" />
+    <Build Include="Table\dbo.CheckInOut.sql" />
+    <Build Include="Table\dbo.Billing.sql" />
+    <Build Include="Alter_CustomerReservation_AddPayment.sql" />
   </ItemGroup>
 </Project>
